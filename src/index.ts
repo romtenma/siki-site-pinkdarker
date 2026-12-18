@@ -17,7 +17,7 @@
 import type {
   BoardInfo, BoardRef, Post, PostContext, PostDraft, PostResult, SiteContext, SitePlugin, SiteRef,
   ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow, VoteKind, VoteResult,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 
 export const HOST = 'pinkdarker.com'
 const ORIGIN = `https://${HOST}`
